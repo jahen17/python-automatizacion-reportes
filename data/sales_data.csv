@@ -1,0 +1,11 @@
+order_id,customer_name,city,product,category,quantity,unit_price,order_status
+1,Carlos Ramirez,Lima,Laptop Lenovo IdeaPad,Laptops,1,2500.00,completed
+2,Maria Torres,Arequipa,Mouse Logitech M170,Accessories,2,45.00,completed
+3,Luis Mendoza,Lima,SSD Kingston 1TB,Storage,2,280.00,pending
+4,Ana Lopez,Trujillo,Monitor Samsung 24,Monitors,1,650.00,completed
+5,Pedro Castillo,Cusco,Mechanical Keyboard Redragon,Accessories,1,180.00,cancelled
+6,Lucia Fernandez,Lima,USB-C Hub,Accessories,3,95.00,completed
+7,Carlos Ramirez,Lima,Gaming Headset HyperX,Audio,1,230.00,completed
+8,Maria Torres,Arequipa,HP Ink Printer,Printers,1,420.00,completed
+9,Luis Mendoza,Lima,Mouse Logitech M170,Accessories,1,45.00,completed
+10,Ana Lopez,Trujillo,Laptop Lenovo IdeaPad,Laptops,1,2500.00,completed

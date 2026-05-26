@@ -1,0 +1,9 @@
+order_id,customer_name,city,product,category,quantity,unit_price,total_sale,order_status
+1,Carlos Ramirez,Lima,Laptop Lenovo IdeaPad,Laptops,1,2500.0,2500.0,completed
+2,Maria Torres,Arequipa,Mouse Logitech M170,Accessories,2,45.0,90.0,completed
+4,Ana Lopez,Trujillo,Monitor Samsung 24,Monitors,1,650.0,650.0,completed
+6,Lucia Fernandez,Lima,USB-C Hub,Accessories,3,95.0,285.0,completed
+7,Carlos Ramirez,Lima,Gaming Headset HyperX,Audio,1,230.0,230.0,completed
+8,Maria Torres,Arequipa,HP Ink Printer,Printers,1,420.0,420.0,completed
+9,Luis Mendoza,Lima,Mouse Logitech M170,Accessories,1,45.0,45.0,completed
+10,Ana Lopez,Trujillo,Laptop Lenovo IdeaPad,Laptops,1,2500.0,2500.0,completed
